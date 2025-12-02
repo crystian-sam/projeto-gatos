@@ -1,0 +1,146 @@
+/* ============================
+   1. VARIÁVEIS DO PROJETO
+   - Requisito obrigatório
+   - Controle de cores, fontes e tamanhos
+================================ */
+:root {
+  --cor-principal: #242424;
+  --cor-secundaria: #ffffff;
+  --cor-destaque: #ff8c00;
+  --cor-cinza: #f5f5f5;
+
+  --fonte-principal: 'Poppins', sans-serif;
+  --titulo-size: 3rem;
+  --texto-size: 1rem;
+
+  --radius: 10px;
+  --container: 1100px;
+}
+
+/* ============================
+   2. RESET / BASE
+   - Remove espaçamentos padrão
+   - Define fonte e cor base
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--cor-cinza);
+  font-family: var(--fonte-principal);
+  color: var(--cor-principal);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================
+   3. HEADER
+   - Uso de FLEXBOX (REQUISITO)
+================================ */
+.header {
+  background: var(--cor-secundaria);
+  padding: 20px 0;
+  box-shadow: 0 2px 4px #00000020;
+}
+
+/* FLEXBOX → organização horizontal */
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--cor-principal);
+  font-weight: 500;
+}
+
+/* Tamanho ajustado da logo */
+.logo {
+  width: 80px;
+}
+
+/* ============================
+   4. HERO SECTION
+   - Uso de FLEXBOX (REQUISITO)
+================================ */
+.hero {
+  padding: 60px 0;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: var(--titulo-size);
+}
+
+.hero-text p {
+  font-size: var(--texto-size);
+  margin: 15px 0 25px;
+}
+
+.btn {
+  background: var(--cor-destaque);
+  border: none;
+  padding: 12px 28px;
+  color: var(--cor-secundaria);
+  font-size: 1.1rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.hero-img {
+  width: 380px;
+}
+
+/* ============================
+   5. CARDS DE GATOS
+   - FLEXBOX (REQUISITO)
+================================ */
+.cards {
+  padding: 60px 0;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.card {
+  background: var(--cor-secundaria);
+  padding: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: 0 2px 6px #00000020;
+}
+
+.card img {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+/* ============================
+   6. FOOTER
+================================ */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--cor-principal);
+  background: #e9e9e9;
+}
